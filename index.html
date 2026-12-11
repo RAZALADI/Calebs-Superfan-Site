@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Favorite Deltarune songs</title>
+    <link rel="shortcut icon" type="image/png" href="images/hi.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div class="black box1 center-content">
+      <div class="black holder">
+        <img id="placeholder" src="images/deltaroon.png" alt="Deltarune" />
+
+        <iframe
+          id="player"
+          class="hidden"
+          src=""
+          height="100%"
+          width="100%"
+          allow="autoplay"
+        ></iframe>
+      </div>
+    </div>
+
+    <div class="black box2 center-content">
+      <div class="yellow container">
+
+        <div class="row light-blue center-content">
+          <div class="green line center-content" onclick="changeSong(0)">
+            <p>Chaos King</p>
+          </div>
+
+          <div class="green line center-content" onclick="changeSong(1)">
+            <p>A Cyber's World</p>
+          </div>
+        </div>
+
+        <div class="row light-blue center-content">
+          <div class="green line center-content" onclick="changeSong(2)">
+            <p>Hammer of Justice</p>
+          </div>
+
+          <div class="green line center-content" onclick="changeSong(3)">
+            <p>Who might you be?</p>
+          </div>
+        </div>
+
+        <div class="white text center-content">
+          <p id="description">
+            I chose each of these songs because they either made me feel
+            something while playing or sound good to me.
+          </p>
+        </div>
+
+        <button onclick="nextSong()">Next Song →</button>
+
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
